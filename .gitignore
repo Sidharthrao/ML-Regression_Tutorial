@@ -142,7 +142,9 @@ env/
 venv/
 ENV/
 env.bak/
+env.bak/
 venv.bak/
+verification_env/
 
 # Spyder project settings
 .spyderproject
